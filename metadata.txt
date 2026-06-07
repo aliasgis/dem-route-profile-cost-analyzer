@@ -1,0 +1,17 @@
+[general]
+name=DEM Route Profile and Terrain Cost Analyzer
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=DEM route profile, 3D terrain section, multi-DEM comparison, and terrain cost analysis tool.
+about=This plugin creates terrain profiles from clicked route points on DEM raster layers. It supports 2D elevation profiles, 3D section viewing, multi-DEM comparison, elevation difference charts, slope-based terrain cost calculation, CSV export, GeoPackage sample point export, 3D LineStringZ export, and project CRS information.
+version=2.0.0
+author=CarbonAce Co., Ltd.
+email=aliasgis@gmail.com
+homepage=https://github.com/aliasgis/dem-route-profile-cost-analyzer
+tracker=https://github.com/aliasgis/dem-route-profile-cost-analyzer/issues
+repository=https://github.com/aliasgis/dem-route-profile-cost-analyzer
+category=Raster
+tags=DEM,elevation profile,terrain cost,3D profile,slope,multi DEM,GeoPackage,LineStringZ
+icon=icon.png
+experimental=False
+deprecated=False
