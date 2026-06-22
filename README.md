@@ -1,77 +1,149 @@
-# DEM Route Profile & Terrain Cost Analyzer
+# DEM Route Profile & Earthwork Analyzer
 
-A QGIS plugin for DEM-based route profiling, terrain cost analysis, multi-DEM comparison, and 3D profile visualization.
+A professional QGIS plugin for terrain analysis, DEM profiling, earthwork volume estimation, and engineering-oriented terrain visualization.
+
+🌍 Worldwide Downloads: 374+
+
+🌎 Users from the United States, Italy, Spain, Brazil, China, Indonesia and more.
+
+✅ QGIS 3.x Support
+
+✅ QGIS 4.x Support
+
+✅ Multi-language Support
+
+---
 
 ## Key Features
 
-- Create a route by clicking points on the QGIS map canvas
-- Generate a 2D DEM elevation profile
-- Display a 3D line profile
-- Compare multiple DEM raster layers
-- Calculate elevation differences between DEMs
-- Estimate terrain COST using distance, slope, and ascent penalties
-- Export profile results to CSV
-- Export sample points to GeoPackage
-- Export a 3D LineStringZ route to GeoPackage
-- Show project CRS and DEM CRS information
-- Korean and English UI support
-- Compatible with QGIS 3.x and QGIS 4.x
+### DEM Elevation Profile
 
-## Basic Usage
+Generate detailed elevation profiles from user-defined paths.
 
-1. Load a DEM raster layer in QGIS.
-2. Click **DEM Profile Click** on the toolbar.
-3. Click two or more points on the map canvas to create a route.
-4. The elevation profile, 3D profile, and terrain statistics are generated automatically.
-5. Right-click on the map canvas to clear the current route.
+* Interactive profile generation
+* Elevation statistics
+* Distance analysis
+* Slope visualization
 
-## Terrain COST Model
 
-The plugin calculates a terrain difficulty index based on:
 
-- Total route distance
-- Slope penalty
-- Elevation gain penalty
-- Steep slope distance
+---
 
-This can support:
+### Earthwork Volume Analysis
 
-- Hiking route analysis
-- Forestry and mountain operation planning
-- Agricultural machinery path assessment
-- Terrain accessibility studies
-- Infrastructure route planning
-- DEM quality comparison
+Calculate basic cut and fill volumes directly from DEM data.
 
-## Multi-DEM Comparison
+Features:
 
-The plugin can compare two or more DEM layers along the same clicked route. The first selected DEM is used as the reference layer, and elevation differences are plotted automatically.
+* Cut Volume Calculation
+* Fill Volume Calculation
+* Earthwork Statistics
+* Cut/Fill Visualization Layer
+* CSV Export
 
-## Export Options
 
-- CSV profile table
-- GeoPackage sample points
-- GeoPackage 3D LineStringZ
-- Graph image export
+---
 
-## Language Support
+### 3D Terrain Profile
 
-- Korean
-- English
+Visualize terrain profiles in an interactive 3D environment.
 
-The plugin automatically uses English when the QGIS/system locale starts with `en`. Korean is used as the default language.
+* 3D terrain profile
+* Terrain inspection
+* Engineering review support
 
-## Requirements
 
-- QGIS 3.x or QGIS 4.x
-- At least one raster DEM layer
+---
+
+### Terrain Cost Analysis
+
+Estimate terrain difficulty and route costs based on elevation and slope characteristics.
+
+Features:
+
+* Terrain Cost Index
+* Slope-based analysis
+* Route assessment
+
+---
+
+## Export Functions
+
+* CSV Export
+* GeoPackage Export
+* 3D LineStringZ Export
+
+---
+
+## Applications
+
+This plugin can be applied to:
+
+* Forestry Road Planning
+* Forest Restoration Projects
+* Landslide Recovery Planning
+* Solar Power Site Assessment
+* Terrain Engineering
+* Earthwork Planning
+* DEM Analysis
+* Drone Mapping Projects
+
+---
+
+## Community Edition Features
+
+Included free of charge:
+
+* DEM Profile Analysis
+* Multi DEM Comparison
+* 3D Terrain Profile
+* Terrain Cost Analysis
+* Basic Earthwork Volume Analysis
+* Cut/Fill Map Generation
+* CSV Export
+
+---
+
+## Advanced Features
+
+Advanced enterprise features are available separately.
+
+* Balance Elevation Optimization
+* Construction Cost Estimation
+* Professional PDF Reports
+* LandXML Export
+* Road-Based Earthwork Analysis
+* Forest Road Earthwork Analysis
+
+For enterprise support and advanced modules:
+
+[aliasgis@gmail.com](mailto:aliasgis@gmail.com)
+
+---
+
+## Installation
+
+1. Open QGIS
+2. Plugins → Manage and Install Plugins
+3. Search for "DEM Route Profile & Earthwork Analyzer"
+4. Install
+
+---
 
 ## Developer
 
 CarbonAce Co., Ltd.
 
-Email: aliasgis@gmail.com
+Contact: [aliasgis@gmail.com](mailto:aliasgis@gmail.com)
+
+GitHub Repository:
+
+https://github.com/aliasgis/dem-route-profile-cost-analyzer
+
+---
 
 ## License
 
-GPL-compatible open-source plugin for QGIS.
+Community Edition
+
+
